@@ -1,0 +1,14 @@
+{
+  "name": "kahoot-clone",
+  "version": "1.0.0",
+  "description": "Quiz game similar to Kahoot for ZS Vojnovicova",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}

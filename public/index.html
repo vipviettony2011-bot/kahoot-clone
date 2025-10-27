@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ZŠ Vojnovičová - Host</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJFyzr4KEl3ZAZ7Ubsgb7aK85kGS3NgK5fOA&s" alt="logo">
+      <div>
+        <h1>ZŠ Vojnovičová — Quiz Host</h1>
+        <div class="small">Create room, show QR or PIN, run the quiz.</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="section">
+        <div class="controls">
+          <label>Topic:
+            <select id="topic">
+              <option value="grimm">Brothers Grimm</option>
+              <option value="czech">Czech Republic</option>
+              <option value="school">Our School</option>
+            </select>
+          </label>
+
+          <label>Questions:
+            <select id="count">
+              <option value="3">3</option>
+              <option value="5" selected>5</option>
+              <option value="10">10</option>
+            </select>
+          </label>
+
+          <button id="createRoomBtn">Create Room</button>
+          <button id="startNextBtn" disabled>Next Question</button>
+        </div>
+
+        <div id="roomInfo" class="qr small" style="margin-top:12px"></div>
+
+        <div id="questionArea" style="margin-top:14px"></div>
+      </div>
+
+      <div class="section">
+        <h3>Players</h3>
+        <ul id="players" class="players-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
